@@ -10,6 +10,7 @@ Guadalajara, Mexico 🇲🇽 · EU citizen 🇮🇹 (can work anywhere in the EU
 <a href="https://www.linkedin.com/in/samupif"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="https://rewardshub.cloud"><img src="https://img.shields.io/badge/RewardsHub-rewardshub.cloud-22C55E?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
 </p>
+
 ---
  
 ## 🚀 About Me
