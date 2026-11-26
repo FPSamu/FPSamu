@@ -55,7 +55,7 @@ I build AI agent tooling, LLM integrations and full-stack and mobile products th
 | Project | Description | Stack | Date | Links |
 |---|---|---|---|---|
 | **N.U.T.S.** (Neural Understanding & Text Synthesizer) | Language model built from scratch, to be hosted on AWS | `Python` `AWS` | 2026 - Present | [Code](https://github.com/FPSamu/NUTS) |
-| **Unitree Humanoid Person-Following** | Real-time computer vision system that lets a Unitree humanoid robot detect, track and follow a person | `Python` `YOLO` `OpenCV` | Aug 2026 - Present | |
+| **Unitree Humanoid Person-Following** | Real-time computer vision system that lets a Unitree humanoid robot detect, track and follow a person | `Python` `YOLO` `OpenCV` | Aug 2026 - Present | [Code](https://github.com/FPSamu/Humanoid) |
 | **Scalable Cloud Architecture** | Scalable infrastructure on AWS with load balancing and container orchestration | `AWS` `Terraform` `Kubernetes` | Aug 2026 - Present | |
 | **GreenITESO** | Platform that promotes sustainable habits in the university community. I'm the software architect on an 18-person team | `React` `FastAPI` | Aug 2026 - Present | |
 | **Guadalajara Urban Flood Simulation** | Agent-based model of urban flooding caused by clogged storm drains. Accepted to present at **GAMA Days** | `GAMA` `GAML` | 2026 | |
