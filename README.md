@@ -20,7 +20,8 @@ I build AI agent tooling, LLM integrations and full-stack and mobile products th
 - 🎓 B.S. in Software Engineering from ITESO, December 2026 (GPA 9.3/10)
 - 💼 Software Engineering Intern at **Oracle**, building AI agent tooling and test automation
 - 🏦 Part-time Software Engineer at **Murciélago Software**, building regulated digital banking products
-- 🏗️ Founder of **RewardsHub**, a live loyalty platform with two apps on the App Store
+- 👨‍💻 Founder of **RewardsHub**, a live loyalty platform with two apps on the App Store
+- 💲 I also built PIA, an AI budgeting app published on the App Store
 - 📅 Looking for a full-time Software Engineer role starting **January 2027**
 - 🏊 Training for an Ironman 70.3 in my free time
 ---
@@ -57,7 +58,7 @@ I build AI agent tooling, LLM integrations and full-stack and mobile products th
 | **N.U.T.S.** (Neural Understanding & Text Synthesizer) | Language model built from scratch, to be hosted on AWS | `Python` `AWS` | 2026 - Present | [Code](https://github.com/FPSamu/NUTS) |
 | **Unitree Humanoid Person-Following** | Real-time computer vision system that lets a Unitree humanoid robot detect, track and follow a person | `Python` `YOLO` `OpenCV` | Aug 2026 - Present | [Code](https://github.com/FPSamu/Humanoid) |
 | **Scalable Cloud Architecture** | Scalable infrastructure on AWS with load balancing and container orchestration | `AWS` `Terraform` `Kubernetes` | Aug 2026 - Present | |
-| **GreenITESO** | Platform that promotes sustainable habits in the university community. Software engineer on an 18-person team, helped define the architecture" | `React` `FastAPI` | Aug 2026 - Present | |
+| **GreenITESO** | Platform that promotes sustainable habits in the university community. Software engineer on an 18-person team, helped define the architecture | `React` `FastAPI` | Aug 2026 - Present | |
 | **Guadalajara Urban Flood Simulation** | Agent-based model of urban flooding caused by clogged storm drains. Accepted to present at **GAMA Days** | `GAMA` `GAML` | 2026 | |
 | **PIA, Personal Income Assistant** | AI-powered budgeting app that analyzes transactions and gives personalized saving recommendations. Launched on the App Store in 2026 with 50+ users | `React Native` `Node.js` `Python` `PostgreSQL` | May 2025 - Oct 2026 | [App Store](https://apps.apple.com/us/app/pia-personal-finance/id6818041952) · [Details](https://fpsamu.github.io/Portfolio/proyecto/pia-personal-income-assistant) |
 | **SportsPredict** | Full-stack ML web app for real-time soccer data analysis and predictive modeling, with a multi-database design | `Python` `MongoDB` `Dgraph` `Cassandra` | Jun 2024 - Jun 2025 | [Details](https://fpsamu.github.io/Portfolio/proyecto/sportspredict) |
