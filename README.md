@@ -17,7 +17,7 @@ Guadalajara, Mexico 🇲🇽 · EU citizen 🇮🇹 (can work anywhere in the EU
  
 I build AI agent tooling, LLM integrations and full-stack and mobile products that real people use every day.
  
-- 🎓 Software Engineering student at **ITESO**, class of **2026** (GPA 9.3/10)
+- 🎓 B.S. in Software Engineering from ITESO, December 2026 (GPA 9.3/10)
 - 💼 Software Engineering Intern at **Oracle**, building AI agent tooling and test automation
 - 🏦 Part-time Software Engineer at **Murciélago Software**, building regulated digital banking products
 - 🏗️ Founder of **RewardsHub**, a live loyalty platform with two apps on the App Store
