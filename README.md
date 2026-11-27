@@ -21,7 +21,7 @@ I build AI agent tooling, LLM integrations and full-stack and mobile products th
 - 💼 Software Engineering Intern at **Oracle**, building AI agent tooling and test automation
 - 🏦 Part-time Software Engineer at **Murciélago Software**, building regulated digital banking products
 - 👨‍💻 Founder of **RewardsHub**, a live loyalty platform with two apps on the App Store
-- 💲 I also built PIA, an AI budgeting app published on the App Store
+- 💲 I also built **PIA**, an AI budgeting app published on the App Store
 - 📅 Looking for a full-time Software Engineer role starting **January 2027**
 - 🏊 Training for an Ironman 70.3 in my free time
 ---
